@@ -81,4 +81,13 @@ public class ContactRestController {
 
         return ResponseEntity.noContent().build();
     }
+    @GetMapping("/statistics")
+public java.util.Map<String, Object> getStatistics() {
+
+    return java.util.Map.of(
+            "totalCustomers", contactService.getTotalContacts(),
+            "contributorStudentId", "73198"
+    );
+   }
+}
 }
