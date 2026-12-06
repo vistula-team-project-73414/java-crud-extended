@@ -29,7 +29,11 @@ public class MainView extends VerticalLayout {
         setPadding(true);
         setSpacing(true);
 
+<<<<<<< HEAD
         add(new H2("Contact Management System"));
+=======
+        add(new H2("My Contact Management System"));
+>>>>>>> db79a72ca431d46278b5ab8ece670813f30f0350
 
         nameField.setRequired(true);
         emailField.setRequired(true);
@@ -64,7 +68,11 @@ public class MainView extends VerticalLayout {
         add(form, buttons, grid);
 
         // Example records
+<<<<<<< HEAD
         contacts.add(new Contact("Alice Smith", "alice@example.com"));
+=======
+        contacts.add(new Contact("Priveledge 73402", "73402@example.com"));
+>>>>>>> db79a72ca431d46278b5ab8ece670813f30f0350
         contacts.add(new Contact("John Brown", "john@example.com"));
 
         refreshGrid();
@@ -80,7 +88,11 @@ public class MainView extends VerticalLayout {
 
         refreshGrid();
         clearForm();
+<<<<<<< HEAD
         Notification.show("Contact added successfully");
+=======
+        Notification.show("Contact added successfully!");
+>>>>>>> db79a72ca431d46278b5ab8ece670813f30f0350
     }
 
     private void updateContact() {
@@ -96,7 +108,11 @@ public class MainView extends VerticalLayout {
 
         refreshGrid();
         clearForm();
+<<<<<<< HEAD
         Notification.show("Contact updated successfully");
+=======
+        Notification.show("Contact updated successfully!");
+>>>>>>> db79a72ca431d46278b5ab8ece670813f30f0350
     }
 
     private void deleteContact() {
@@ -108,7 +124,11 @@ public class MainView extends VerticalLayout {
         contacts.remove(selectedContact);
         refreshGrid();
         clearForm();
+<<<<<<< HEAD
         Notification.show("Contact deleted successfully");
+=======
+        Notification.show("Contact deleted successfully!");
+>>>>>>> db79a72ca431d46278b5ab8ece670813f30f0350
     }
 
     private boolean validForm() {
